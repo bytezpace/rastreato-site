@@ -74,14 +74,4 @@ const countObserver = new IntersectionObserver(
 );
 document.querySelectorAll("[data-count]").forEach((el) => countObserver.observe(el));
 
-// YouTube embed loads only on click
-document.getElementById("ytPoster").addEventListener("click", function () {
-  const iframe = document.createElement("iframe");
-  iframe.src = "https://www.youtube-nocookie.com/embed/qdp-PBbxga0?autoplay=1&rel=0";
-  iframe.title = "Rastreato - Videotelemetria";
-  iframe.allow = "autoplay; encrypted-media; picture-in-picture";
-  iframe.allowFullscreen = true;
-  this.replaceWith(iframe);
-});
-
 document.getElementById("year").textContent = new Date().getFullYear();
