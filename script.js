@@ -1,4 +1,4 @@
-const WA_NUMBER = "5538999497070";
+const WA_NUMBER = "5538991224699";
 
 // WhatsApp links with a prefilled message per button
 document.querySelectorAll("[data-wa]").forEach((el) => {
